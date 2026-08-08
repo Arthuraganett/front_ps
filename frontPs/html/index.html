@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SafeBuy</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="dark">
+
+<header>
+
+<div class="logo">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h1>TrustBot</h1>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="#">Início</a></li>
+
+<li><a href="#">Como Funciona</a></li>
+
+<li><a href="#">Histórico</a></li>
+
+<li><a href="#">Contato</a></li>
+
+</ul>
+
+</nav>
+
+<div class="actions">
+
+<button id="themeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+<button id="loginBtn" onclick="window.location='login.html'">
+    Entrar
+    </button>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h2>
+
+Analise qualquer produto antes de comprar.
+
+</h2>
+
+<p>
+
+Cole o link de um produto da Shopee, Amazon, Mercado Livre ou AliExpress e receba uma análise completa de confiabilidade.
+
+</p>
+
+<div class="searchBox">
+
+    <input id="productLink" type="text" placeholder="Cole aqui o link do produto">
+
+<button id="analisar">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Analisar
+
+</button>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<div class="phone">
+
+<div class="screen">
+
+<div class="score">
+
+92%
+
+</div>
+
+<p>Confiabilidade</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<div class="card">
+
+<i class="fa-solid fa-lock"></i>
+
+<h3>Compra Segura</h3>
+
+<p>
+
+Verificamos vendedores, avaliações e reputação.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-star"></i>
+
+<h3>Avaliações</h3>
+
+<p>
+
+Analise comentários automaticamente.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-box"></i>
+
+<h3>Produto</h3>
+
+<p>
+
+Detectamos possíveis golpes e anúncios suspeitos.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="steps">
+
+<h2>Como Funciona</h2>
+
+<div class="timeline">
+
+<div class="step">
+
+<div class="number">1</div>
+
+<h3>Cole o Link</h3>
+
+</div>
+
+<div class="step">
+
+<div class="number">2</div>
+
+<h3>Análise</h3>
+
+</div>
+
+<div class="step">
+
+<div class="number">3</div>
+
+<h3>Resultado</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="dashboard">
+
+<h2>Resultado da Análise</h2>
+
+<div class="dashboard-card">
+
+<div class="circle">
+
+<span id="percent">
+
+0%
+
+</span>
+
+</div>
+
+<div class="info">
+
+<div class="item">
+
+<span>Produto Original</span>
+
+<div class="bar">
+
+<div class="fill" style="width:95%"></div>
+
+</div>
+
+</div>
+
+<div class="item">
+
+<span>Vendedor</span>
+
+<div class="bar">
+
+<div class="fill" style="width:90%"></div>
+
+</div>
+
+</div>
+
+<div class="item">
+
+<span>Entrega</span>
+
+<div class="bar">
+
+<div class="fill" style="width:88%"></div>
+
+</div>
+
+</div>
+
+<div class="item">
+
+<span>Avaliações</span>
+
+<div class="bar">
+
+<div class="fill" style="width:96%"></div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 SafeBuy
+
+Todos os direitos reservados.
+
+</p>
+
+</footer>
+
+<script src="js/app.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/toast.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Login - SafeBuy</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body class="dark">
+
+<div class="loginBox">
+
+<h2>Entrar</h2>
+
+<input id="email" type="email" placeholder="Email">
+
+<input id="senha" type="password" placeholder="Senha">
+
+<button onclick="fazerLogin()">
+
+Entrar
+
+</button>
+
+<p>
+
+Ainda não possui conta?
+
+<a href="cadastro.html">
+
+Cadastre-se
+
+</a>
+
+</p>
+
+</div>
+
+<script src="js/auth.js"></script>
+
+<script>
+
+function fazerLogin(){
+
+const email=document.getElementById("email").value;
+
+const senha=document.getElementById("senha").value;
+
+if(Auth.login(email,senha)){
+
+window.location="index.html";
+
+}else{
+
+    Toast.show("Email ou senha inválidos","#ff5757");
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
